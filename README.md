@@ -1,0 +1,2 @@
+# Power-Automate-Automation-Save-Email-Attachments-from-Outlook-to-OneDrive
+This project automates email attachment management using Microsoft Power Automate and OneDrive for Business. Incoming emails are monitored, attachments are identified and categorized as invoices, receipts, or contracts, then automatically stored in designated folders, improving organization, efficiency, accuracy, and compliance. across departments.
